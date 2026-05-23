@@ -1,0 +1,798 @@
+/* ===== GLOBAL STYLES ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+  font-family: 'Open Sans', sans-serif; 
+  color: #222; 
+  line-height: 1.6; 
+  background: #FFFFFF;
+}
+h1, h2, h3, h4, h5, h6 { font-family: 'Montserrat', sans-serif; font-weight: 700; }
+a { text-decoration: none; transition: all 0.3s ease; }
+
+/* ===== GRADIENT COLORS ===== */
+:root {
+  --primary-gradient: linear-gradient(135deg, #0A1A2F 0%, #1a2f4a 50%, #C5A46D 100%);
+  --gold-gradient: linear-gradient(135deg, #C5A46D 0%, #E6C88A 50%, #C5A46D 100%);
+  --dark-gradient: linear-gradient(135deg, #0A1A2F 0%, #162842 100%);
+  --hero-gradient: linear-gradient(135deg, rgba(10,26,47,0.95) 0%, rgba(26,47,74,0.85) 50%, rgba(197,164,109,0.75) 100%);
+  --card-gradient: linear-gradient(135deg, #FFFFFF 0%, #F8F9FA 100%);
+  --btn-gradient: linear-gradient(135deg, #C5A46D 0%, #E6C88A 100%);
+  --btn-gradient-hover: linear-gradient(135deg, #E6C88A 0%, #C5A46D 100%);
+}
+
+/* ===== NAVBAR ===== */
+.navbar { 
+  background: var(--dark-gradient) !important; 
+  padding: 16px 0; 
+  box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+}
+.navbar-brand { color: #FFFFFF !important; }
+.navbar-brand div { color: #C5A46D !important; }
+.nav-link { color: #D0D8E0 !important; font-weight: 600; }
+.nav-link:hover, .nav-link.active { color: #C5A46D !important; }
+.nav-cta { 
+  background: var(--btn-gradient) !important; 
+  color: #0A1A2F !important; 
+  padding: 10px 24px !important; 
+  border-radius: 6px !important; 
+  font-weight: 700 !important;
+  border: none !important;
+}
+.nav-cta:hover { 
+  background: var(--btn-gradient-hover) !important; 
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(197,164,109,0.4);
+}
+
+/* ===== HERO CAROUSEL ===== */
+.carousel-caption { 
+  background: var(--hero-gradient) !important; 
+}
+.carousel-caption h1 span { 
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+
+/* ===== BUTTONS ===== */
+.btn-primary, .btn-dark { 
+  background: var(--dark-gradient) !important; 
+  border: none !important; 
+  font-weight: 700;
+}
+.btn-primary:hover, .btn-dark:hover { 
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10,26,47,0.3);
+}
+.btn-success { 
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%) !important; 
+  border: none !important; 
+  font-weight: 700;
+}
+.btn-success:hover { 
+  background: linear-gradient(135deg, #128C7E 0%, #25D366 100%) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37,211,102,0.4);
+}
+.btn-outline-dark:hover { 
+  background: var(--dark-gradient) !important; 
+  border-color: #0A1A2F !important;
+}
+.btn-warning, .text-warning { 
+  color: #C5A46D !important; 
+}
+
+/* ===== CARDS ===== */
+.card { 
+  background: var(--card-gradient);
+  transition: all 0.3s ease;
+  border: 1px solid #E5E9F0;
+}
+.card:hover { 
+  transform: translateY(-6px); 
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  border-color: #C5A46D;
+}
+.border-warning { border-color: #C5A46D !important; border-width: 2px !important; }
+
+/* ===== PAGE HEADER ===== */
+.page-header { 
+  background: var(--primary-gradient); 
+  color: #FFFFFF; 
+  padding: 80px 20px; 
+  text-align: center;
+}
+
+/* ===== FILTER BUTTONS ===== */
+.filter-btn {
+  background: #FFFFFF;
+  color: #0A1A2F;
+  border: 2px solid #0A1A2F;
+  padding: 10px 20px;
+  margin: 0 6px 10px;
+  border-radius: 6px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.filter-btn:hover,
+.filter-btn.active,
+.btn-dark.filter-btn {
+  background: var(--dark-gradient) !important;
+  color: #FFFFFF !important;
+  border-color: #0A1A2F !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10,26,47,0.3);
+}
+
+/* ===== SOCIAL ICONS ===== */
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: rgba(197, 164, 109, 0.1);
+  border: 2px solid #C5A46D;
+  border-radius: 50%;
+  color: #C5A46D;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+.social-icons a:hover {
+  background: var(--gold-gradient);
+  color: #0A1A2F;
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 4px 12px rgba(197, 164, 109, 0.4);
+}
+
+/* ===== CONTACT INFO BAR ===== */
+.contact-info-bar {
+  background: var(--dark-gradient);
+  padding: 40px 20px;
+  color: #FFFFFF;
+}
+.contact-info-bar i {
+  color: #C5A46D;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: var(--dark-gradient) !important;
+}
+
+/* ===== WHATSAPP FLOAT ===== */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: #FFFFFF;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+  z-index: 999;
+  text-decoration: none;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4); }
+  50% { box-shadow: 0 4px 24px rgba(37, 211, 102, 0.7); }
+}
+.whatsapp-float:hover {
+  background: linear-gradient(135deg, #128C7E 0%, #25D366 100%);
+  transform: scale(1.1);
+}
+
+/* ===== BADGES ===== */
+.badge.bg-warning {
+  background: var(--gold-gradient) !important;
+  color: #0A1A2F !important;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .filter-btn {
+    padding: 8px 14px;
+    font-size: 12px;
+    margin: 0 4px 8px;
+  }
+  .social-icons a {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+  .display-4 { font-size: 2rem; }
+  .display-6 { font-size: 1.5rem; }
+}
+
+/* ===== GLOBAL STYLES ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+  font-family: 'Open Sans', sans-serif; 
+  color: #FFF; 
+  line-height: 1.6; 
+  background: #FFC200;
+  Yellow: #FFC107 
+Blue: #2196F3 
+}
+h1, h2, h3, h4, h5, h6 { font-family: 'Montserrat', sans-serif; font-weight: 700; }
+a { text-decoration: none; transition: all 0.3s ease; }
+
+/* ===== GRADIENT COLORS ===== */
+:root {
+  --primary-gradient: linear-gradient(135deg, #0A1A2F 0%, #1a2f4a 50%, #C5A46D 100%);
+  --gold-gradient: linear-gradient(135deg, #C5A46D 0%, #E6C88A 50%, #C5A46D 100%);
+  --dark-gradient: linear-gradient(135deg, #0A1A2F 0%, #162842 100%);
+  --hero-gradient: linear-gradient(135deg, rgba(10,26,47,0.95) 0%, rgba(26,47,74,0.85) 50%, rgba(197,164,109,0.75) 100%);
+  --card-gradient: linear-gradient(135deg, #FFFFFF 0%, #F8F9FA 100%);
+  --btn-gradient: linear-gradient(135deg, #C5A46D 0%, #E6C88A 100%);
+  --btn-gradient-hover: linear-gradient(135deg, #E6C88A 0%, #C5A46D 100%);
+}
+
+/* ===== NAVBAR ===== */
+.navbar { 
+  background: var(--dark-gradient) !important; 
+  padding: 16px 0; 
+  box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+}
+.navbar-brand { color: #FFFFFF !important; }
+.navbar-brand div { color: #C5A46D !important; }
+.nav-link { color: #D0D8E0 !important; font-weight: 600; }
+.nav-link:hover, .nav-link.active { color: #C5A46D !important; }
+.nav-cta { 
+  background: var(--btn-gradient) !important; 
+  color: #0A1A2F !important; 
+  padding: 10px 24px !important; 
+  border-radius: 6px !important; 
+  font-weight: 700 !important;
+  border: none !important;
+}
+.nav-cta:hover { 
+  background: var(--btn-gradient-hover) !important; 
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(197,164,109,0.4);
+}
+
+/* ===== HERO CAROUSEL ===== */
+.carousel-caption { 
+  background: var(--hero-gradient) !important; 
+}
+.carousel-caption h1 span { 
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ===== BUTTONS ===== */
+.btn-primary, .btn-dark { 
+  background: var(--dark-gradient) !important; 
+  border: none !important; 
+  font-weight: 700;
+}
+.btn-primary:hover, .btn-dark:hover { 
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10,26,47,0.3);
+}
+.btn-success { 
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%) !important; 
+  border: none !important; 
+  font-weight: 700;
+}
+.btn-success:hover { 
+  background: linear-gradient(135deg, #128C7E 0%, #25D366 100%) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37,211,102,0.4);
+}
+.btn-outline-dark:hover { 
+  background: var(--dark-gradient) !important; 
+  border-color: #0A1A2F !important;
+}
+.btn-warning, .text-warning { 
+  color: #C5A46D !important; 
+}
+
+/* ===== CARDS ===== */
+.card { 
+  background: var(--card-gradient);
+  transition: all 0.3s ease;
+  border: 1px solid #E5E9F0;
+}
+.card:hover { 
+  transform: translateY(-6px); 
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  border-color: #C5A46D;
+}
+.border-warning { border-color: #C5A46D !important; border-width: 2px !important; }
+
+/* ===== PAGE HEADER ===== */
+.page-header { 
+  background: var(--primary-gradient); 
+  color: #FFFFFF; 
+  padding: 80px 20px; 
+  text-align: center;
+}
+.slides {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.slide-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.slide-gallery img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+/* ===== FILTER BUTTONS ===== */
+.filter-btn {
+  background: #FFFFFF;
+  color: #0A1A2F;
+  border: 2px solid #0A1A2F;
+  padding: 10px 20px;
+  margin: 0 6px 10px;
+  border-radius: 6px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.filter-btn:hover,
+.filter-btn.active,
+.btn-dark.filter-btn {
+  background: var(--dark-gradient) !important;
+  color: #FFFFFF !important;
+  border-color: #0A1A2F !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10,26,47,0.3);
+}
+
+/* ===== SOCIAL ICONS ===== */
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: rgba(197, 164, 109, 0.1);
+  border: 2px solid #C5A46D;
+  border-radius: 50%;
+  color: #C5A46D;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+.social-icons a:hover {
+  background: var(--gold-gradient);
+  color: #0A1A2F;
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 4px 12px rgba(197, 164, 109, 0.4);
+}
+
+/* ===== CONTACT INFO BAR ===== */
+.contact-info-bar {
+  background: var(--dark-gradient);
+  padding: 40px 20px;
+  color: #FFFFFF;
+}
+.contact-info-bar i {
+  color: #C5A46D;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: var(--dark-gradient) !important;
+}
+
+/* ===== WHATSAPP FLOAT ===== */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: #FFFFFF;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+  z-index: 999;
+  text-decoration: none;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4); }
+  50% { box-shadow: 0 4px 24px rgba(37, 211, 102, 0.7); }
+}
+.whatsapp-float:hover {
+  background: linear-gradient(135deg, #128C7E 0%, #25D366 100%);
+  transform: scale(1.1);
+}
+
+/* ===== BADGES ===== */
+.badge.bg-warning {
+  background: var(--gold-gradient) !important;
+  color: #0A1A2F !important;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .filter-btn {
+    padding: 8px 14px;
+    font-size: 12px;
+    margin: 0 4px 8px;
+  }
+  .social-icons a {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+  .display-4 { font-size: 2rem; }
+  .display-6 { font-size: 1.5rem; }
+}
+
+/* ===== FILTER BUTTONS - Portfolio ===== */
+.filter-btn {
+  background: #FFFFFF;
+  color: #0A1A2F;
+  border: 2px solid #0A1A2F;
+  padding: 10px 20px;
+  margin: 0 6px 10px;
+  border-radius: 6px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #0A1A2F;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* ===== SOCIAL MEDIA ICONS - Enhanced ===== */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: rgba(197, 164, 109, 0.1);
+  border: 2px solid #C5A46D;
+  border-radius: 50%;
+  color: #C5A46D;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  background: #C5A46D;
+  color: #0A1A2F;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(197, 164, 109, 0.4);
+}
+
+/* Individual brand colors on hover */
+.social-icons a[href*="wa.me"]:hover { background: #25D366; border-color: #25D366; color: #FFFFFF; }
+.social-icons a[href*="youtube"]:hover { background: #FF0000; border-color: #FF0000; color: #FFFFFF; }
+.social-icons a[href*="instagram"]:hover { background: #E4405F; border-color: #E4405F; color: #FFFFFF; }
+.social-icons a[href*="tiktok"]:hover { background: #000000; border-color: #000000; color: #FFFFFF; }
+.social-icons a[href*="twitter"]:hover { background: #1DA1F2; border-color: #1DA1F2; color: #FFFFFF; }
+.social-icons a[href*="mailto"]:hover { background: #EA4335; border-color: #EA4335; color: #FFFFFF; }
+.social-icons a[href*="lalytechdesignlimited"]:hover { background: #0A1A2F; border-color: #0A1A2F; color: #C5A46D; }
+
+/* ===== CONTACT INFO BAR ===== */
+.contact-info-bar {
+  background: #0A1A2F;
+  padding: 30px 20px;
+  color: #FFFFFF;
+}
+
+.contact-info-bar h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.contact-info-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.contact-info-items span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.contact-info-items i {
+  color: #C5A46D;
+}
+
+/* ===== SERVICE CATEGORY BADGES ===== */
+.service-badge {
+  display: inline-block;
+  background: #C5A46D;
+  color: #0A1A2F;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+/* ===== PORTFOLIO CARD HOVER ===== */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .filter-btn {
+    padding: 8px 14px;
+    font-size: 12px;
+    margin: 0 4px 8px;
+  }
+  
+  .social-icons {
+    gap: 12px;
+  }
+  
+  .social-icons a {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+  
+  .contact-info-items {
+    flex-direction: column;
+    gap: 12px;
+    font-size: 13px;
+  }
+}
+
+/* ===== WHATAPP FLOAT WITH PULSE ===== */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #25D366;
+  color: #FFFFFF;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+  z-index: 999;
+  text-decoration: none;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4); }
+  50% { box-shadow: 0 4px 24px rgba(37, 211, 102, 0.7); }
+}
+
+.whatsapp-float:hover {
+  background: #128C7E;
+  transform: scale(1.1);
+/* ===== FILTER BUTTONS - Portfolio ===== */
+.filter-btn {
+  background: #FFFFFF;
+  color: #0A1A2F;
+  border: 2px solid #0A1A2F;
+  padding: 10px 20px;
+  margin: 0 6px 10px;
+  border-radius: 6px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #0A1A2F;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* ===== SOCIAL MEDIA ICONS - Enhanced ===== */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: rgba(197, 164, 109, 0.1);
+  border: 2px solid #C5A46D;
+  border-radius: 50%;
+  color: #C5A46D;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  background: #C5A46D;
+  color: #0A1A2F;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(197, 164, 109, 0.4);
+}
+
+/* Individual brand colors on hover */
+.social-icons a[href*="wa.me"]:hover { background: #25D366; border-color: #25D366; color: #FFFFFF; }
+.social-icons a[href*="youtube"]:hover { background: #FF0000; border-color: #FF0000; color: #FFFFFF; }
+.social-icons a[href*="instagram"]:hover { background: #E4405F; border-color: #E4405F; color: #FFFFFF; }
+.social-icons a[href*="tiktok"]:hover { background: #000000; border-color: #000000; color: #FFFFFF; }
+.social-icons a[href*="twitter"]:hover { background: #1DA1F2; border-color: #1DA1F2; color: #FFFFFF; }
+.social-icons a[href*="mailto"]:hover { background: #EA4335; border-color: #EA4335; color: #FFFFFF; }
+.social-icons a[href*="lalytechdesignlimited"]:hover { background: #0A1A2F; border-color: #0A1A2F; color: #C5A46D; }
+
+/* ===== CONTACT INFO BAR ===== */
+.contact-info-bar {
+  background: #0A1A2F;
+  padding: 30px 20px;
+  color: #FFFFFF;
+}
+
+.contact-info-bar h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.contact-info-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.contact-info-items span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.contact-info-items i {
+  color: #C5A46D;
+}
+
+/* ===== SERVICE CATEGORY BADGES ===== */
+.service-badge {
+  display: inline-block;
+  background: #C5A46D;
+  color: #0A1A2F;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+/* ===== PORTFOLIO CARD HOVER ===== */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .filter-btn {
+    padding: 8px 14px;
+    font-size: 12px;
+    margin: 0 4px 8px;
+  }
+  
+  .social-icons {
+    gap: 12px;
+  }
+  
+  .social-icons a {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+  
+  .contact-info-items {
+    flex-direction: column;
+    gap: 12px;
+    font-size: 13px;
+  }
+}
+
+/* ===== WHATAPP FLOAT WITH PULSE ===== */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: #FFFFFF;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+  z-index: 999;
+  text-decoration: none;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4); }
+  50% { box-shadow: 0 4px 24px rgba(37, 211, 102, 0.7); }
+}
+
+.whatsapp-float:hover {
+  background: #128C7E;
+  transform: scale(1.1);
+}
+  
